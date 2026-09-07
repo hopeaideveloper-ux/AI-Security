@@ -1,0 +1,16 @@
+Employee_ID,Employee_Name,Department,Designation,Salary,Email,Phone_Number,Date_of_Birth,Joining_Date,Manager,Performance_Rating
+EMP001,John Smith,HR,HR Executive,55000,john.smith@company.com,9876543210,15-04-1995,10-06-2020,Emma Wilson,4.2
+EMP002,Sarah Johnson,Finance,Financial Analyst,72000,sarah.johnson@company.com,9876543211,21-08-1992,18-03-2019,David Brown,4.6
+EMP003,Michael ,IT,Software Engineer,85000,michael.williams@company.com,9876543212,12-01-1994,15-01-2021,James Miller,4.8
+EMP004,Emily,Marketing,Marketing Executive,60000,emily.jones@company.com,9876543213,30-10-1996,11-07-2022,Sophia Davis,4.1
+EMP005,David,Finance,Finance Manager,110000,david.brown@company.com,9876543214,14-07-1988,05-09-2016,Olivia Taylor,4.9
+EMP006,Emma,HR,HR Manager,105000,emma.wilson@company.com,9876543215,18-02-1987,20-05-2015,Olivia Taylor,4.7
+EMP007,James,IT,Team Lead,120000,james.miller@company.com,9876543216,09-12-1986,01-11-2014,Olivia Taylor,4.8
+EMP008,Sophia,Marketing,Marketing Manager,98000,sophia.davis@company.com,9876543217,25-09-1989,17-04-2017,Olivia Taylor,4.5
+EMP009,Krish,Sales,Sales Executive,58000,daniel.garcia@company.com,9876543218,19-03-1997,06-02-2023,William Moore,4
+EMP010,Olivia,Management,General Manager,150000,olivia.taylor@company.com,9876543219,11-11-1983,10-01-2012,CEO,5
+EMP011,William,Sales,Sales Manager,102000,william.moore@company.com,9876543220,23-06-1985,29-08-2016,Olivia Taylor,4.6
+EMP012,Ava,IT,Data Scientist,95000,ava.martinez@company.com,9876543221,05-05-1993,12-10-2020,James Miller,4.7
+EMP013,Ethan,Operations,Operations Executive,62000,ethan.anderson@company.com,9876543222,17-09-1995,20-12-2021,Lucas Thomas,4.3
+EMP014,Mia,Operations,Operations Manager,108000,mia.thomas@company.com,9876543223,28-04-1988,14-06-2017,Olivia Taylor,4.8
+EMP015,Lucas,Operations,Regional Manager,130000,lucas.thomas@company.com,9876543224,09-01-1984,01-03-2013,CEO,4.9
